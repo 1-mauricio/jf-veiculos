@@ -1,0 +1,34 @@
+{
+  "nome": "YZF R3",
+  "marca": "Yamaha",
+  "modelo": "YZF R3",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2024,
+  "anoModelo": 2024,
+  "preco": 27990,
+  "km": 27000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Phantom Purple",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/8d4423f7-7eee-4e53-a7cf-ca75649c0079.jpeg",
+    "/images/veiculos/0a1eaae9-ffca-4278-af4b-e6e6158c91c0.jpeg",
+    "/images/veiculos/c38836df-3f32-4b18-8045-ecdae7bde118.jpeg",
+    "/images/veiculos/14b18385-7878-4102-9e3f-2466999f919a.jpeg"
+  ],
+  "descricao": "A Yamaha YZF-R3 ABS é uma motocicleta esportiva de entrada equipada com motor bicilíndrico de 321 cc e freios ABS de série, voltada tanto para o uso urbano quanto para viagens e pilotagem esportiva.",
+  "opcionais": [
+    "Manual e Chave reserva.",
+    "Moto revisada."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
