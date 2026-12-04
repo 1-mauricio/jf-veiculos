@@ -1,0 +1,33 @@
+{
+  "nome": "CB 600F Hornet",
+  "marca": "Honda",
+  "modelo": "CB 600F Hornet",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2013,
+  "anoModelo": 2013,
+  "preco": 45990,
+  "km": 27000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Branca",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/1e9c0757-7ca4-4923-815e-b15e9b66954c.jpeg",
+    "/images/veiculos/d1ed7257-80f1-4d0c-b8da-8eabef6f38f0.jpeg",
+    "/images/veiculos/a9e7a04b-759c-470a-b9c0-b93f18b85a40.jpeg",
+    "/images/veiculos/893bac34-6592-409e-8493-81996331993b.jpeg"
+  ],
+  "descricao": "A Honda CB 600F Hornet é uma motocicleta naked de 600 cilindradas equipada com motor de 4 cilindros em linha, 102 cv de potência e câmbio de 6 marchas, conhecida pela agilidade urbana, ronco característico. \nUma verdadeira mosca branca. \nBem conservada.",
+  "opcionais": [
+    "Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}

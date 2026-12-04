@@ -1,0 +1,32 @@
+{
+  "nome": "FAN 150",
+  "marca": "Honda",
+  "modelo": "FAN 150",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2015,
+  "anoModelo": 2015,
+  "preco": 11999,
+  "km": 70000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/d73684c6-2785-460b-810a-0c870b8ffe9f.jpeg",
+    "/images/veiculos/a5fa903b-bd99-4d79-a1f9-a4d4b68bd89f.jpeg",
+    "/images/veiculos/cf33568a-2ec0-4de2-af51-fac514c70592.jpeg"
+  ],
+  "descricao": "A Honda CG 150 Fan é uma moto urbana econômica e confiável, equipada com motor Flex de 149,2 cc, partida elétrica e freio a disco dianteiro.",
+  "opcionais": [
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}

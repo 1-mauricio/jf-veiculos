@@ -1,0 +1,35 @@
+{
+  "nome": "XRE 300 Adventure",
+  "marca": "Honda",
+  "modelo": "XRE 300 Adventure",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2020,
+  "anoModelo": 2020,
+  "preco": 25990,
+  "km": 25000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Verde escuro",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/cae38baa-f858-427d-a3d9-ad7398080a5e.jpeg",
+    "/images/veiculos/54d4e5e5-8980-48bf-8174-779f4902ad6e.jpeg",
+    "/images/veiculos/409421d0-2d68-4828-b0b6-cbeeb125483b.jpeg",
+    "/images/veiculos/462ab736-3a6d-44ee-85b5-ab009b697b2a.jpeg"
+  ],
+  "descricao": "A Honda XRE 300 Adventure é uma motocicleta trail multiuso com motor flex de 291,6 cm³, freios ABS de série nas duas rodas, iluminação full LED e visual exclusivo na cor verde fosco, indicada tanto para o uso urbano quanto para estradas e trechos de terra.",
+  "opcionais": [
+    "Único Dono.",
+    "Manual e Chave reserva.",
+    "Pneus novos."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
