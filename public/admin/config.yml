@@ -11,6 +11,20 @@ local_backend:
 media_folder: "public/images/veiculos"
 public_folder: "/images/veiculos"
 
+# Fotos do celular chegam com 3–8 MB cada; o Sveltia envia todas num único
+# commit, e no 4G/5G o Safari derruba a requisição ("Load failed").
+# Converte para WebP e limita a largura antes de enviar.
+media_libraries:
+  default:
+    config:
+      max_file_size: 20000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 1600
+          height: 1600
+
 collections:
   - name: "veiculos"
     label: "Veículos"
