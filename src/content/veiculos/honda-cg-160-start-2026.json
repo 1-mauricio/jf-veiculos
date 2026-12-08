@@ -1,0 +1,33 @@
+{
+  "nome": "CG 160 Start",
+  "marca": "Honda",
+  "modelo": "CG 160 Start",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2026,
+  "anoModelo": 2026,
+  "preco": 19500,
+  "km": 3000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/4606ac41-0e17-4239-ab43-7bd465f09166.webp",
+    "/images/veiculos/2c41a1e2-e2ff-4404-863d-37083b708458.webp",
+    "/images/veiculos/ef5a7b2a-cdaa-469c-8624-ec810876a009.webp"
+  ],
+  "descricao": "A Honda CG 160 Start é a versão de entrada da linha CG, voltada para o uso urbano diário, com foco em economia, manutenção simples e praticidade.",
+  "opcionais": [
+    "Único dono.",
+    "Manual e chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
