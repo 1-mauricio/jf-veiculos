@@ -1,0 +1,32 @@
+{
+  "nome": "FAN 160",
+  "marca": "Honda",
+  "modelo": "FAN 160",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2026,
+  "anoModelo": 2026,
+  "preco": 20990,
+  "km": 0,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Vermelha.",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/bdd8f54c-372f-4509-a1cf-8d64abc65fc9.webp",
+    "/images/veiculos/2f72f571-f27b-4e44-8725-20cb1f7e87f4.webp",
+    "/images/veiculos/9831fe58-1ad4-4d2f-94ec-51ada8dab3f1.webp"
+  ],
+  "descricao": "A Honda CG 160 Fan é uma moto street flex voltada para o uso urbano diário, com motor de 162,7 cc, câmbio de cinco marchas, freios combinados CBS e iluminação em LED no farol e na lanterna.",
+  "opcionais": [
+    "Manual e chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
