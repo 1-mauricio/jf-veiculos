@@ -1,0 +1,32 @@
+{
+  "nome": "NXR 160 BROS",
+  "marca": "Honda",
+  "modelo": "NXR 160 BROS",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2023,
+  "anoModelo": 2023,
+  "preco": 18500,
+  "km": 26000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/c94c660a-098d-439b-908b-6cf381ddf512.webp",
+    "/images/veiculos/43fff7c9-a25e-4cb4-9a0b-292b91029d0f.webp",
+    "/images/veiculos/c49c3e29-d89b-4630-824d-31222c7c342f.webp"
+  ],
+  "descricao": "A Honda NXR 160 Bros é uma moto trail de entrada voltada para o uso urbano e estradas de terra leve, destacando-se pela economia, robustez e versatilidade.\nMotor: monocilíndrico de 162,7 cm³, 4 tempos, arrefecido a ar, com injeção eletrônica e tecnologia FlexOne (gasolina e etanol).",
+  "opcionais": [
+    "Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
