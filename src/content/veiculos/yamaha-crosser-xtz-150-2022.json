@@ -1,0 +1,34 @@
+{
+  "nome": "Crosser XTZ 150",
+  "marca": "Yamaha",
+  "modelo": "Crosser XTZ 150",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2021,
+  "anoModelo": 2022,
+  "preco": 15990,
+  "km": 90000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/363186ce-2a2d-4d1b-8a18-953a2ad2b0a1.webp",
+    "/images/veiculos/be79322a-9c37-40a9-97ba-69755e9b49e0.webp",
+    "/images/veiculos/1f2791a6-0841-430a-9f0e-bc04003aef0b.webp",
+    "/images/veiculos/878ff99a-edac-47b6-afea-25b646919b79.webp"
+  ],
+  "descricao": "A Yamaha XTZ 150 Crosser é uma motocicleta trail de baixa cilindrada (150 cc) pensada para rodar bem tanto no asfalto irregular da cidade quanto em estradas de terra leves, combinando economia, posição de pilotagem confortável e freio ABS de série na roda dianteira.",
+  "opcionais": [
+    "Único dono.",
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
