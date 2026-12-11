@@ -1,0 +1,32 @@
+{
+  "nome": "XRE 300 Adventure",
+  "marca": "Honda",
+  "modelo": "XRE 300 Adventure",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2022,
+  "anoModelo": 2022,
+  "preco": 27990,
+  "km": 58000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Cinza fosco",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/cfff258d-d61d-4e6d-a7bc-374bfa108615.webp",
+    "/images/veiculos/d0bc2abf-042c-4176-b20a-6fb0cfdc025f.webp",
+    "/images/veiculos/2befab96-63ab-48c2-9981-43339bf18548.webp"
+  ],
+  "descricao": "A Honda XRE 300 Adventure é uma trail on/off-road versátil, feita para encarar o trânsito urbano, estradas e trechos de terra com posição de pilotagem elevada e conforto. A versão Adventure se destaca pelo visual exclusivo com pintura cinza fosco e grafismos diferenciados.",
+  "opcionais": [
+    "Manual e Chave Reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
