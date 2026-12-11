@@ -1,0 +1,32 @@
+{
+  "nome": "XRE 300",
+  "marca": "Honda",
+  "modelo": "XRE 300",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2021,
+  "anoModelo": 2021,
+  "preco": 25990,
+  "km": 56000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/6da5b74a-56b5-4ab3-9a7f-9f0d1e756ced.webp",
+    "/images/veiculos/b68d899e-90a0-4b27-9d2a-c5a31f12567e.webp",
+    "/images/veiculos/7df2c7d7-d5e3-4fc6-864a-503e14d25394.webp"
+  ],
+  "descricao": "A Honda XRE 300 é uma motocicleta trail de uso misto (cidade, estrada e terra) com motor monocilíndrico de 291,6 cm³, 25,6 cv de potência, freios a disco com ABS e iluminação full LED.",
+  "opcionais": [
+    "Com Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
