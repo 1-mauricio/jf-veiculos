@@ -1,0 +1,32 @@
+{
+  "nome": "Sahara 300",
+  "marca": "Honda",
+  "modelo": "Sahara 300",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2024,
+  "anoModelo": 2024,
+  "preco": 29990,
+  "km": 22000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Cinza",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/53de6a1c-2ae5-49e1-bda4-c8017688ce07.webp",
+    "/images/veiculos/9b4a0128-8ba1-4723-aa30-58138c2ab177.webp",
+    "/images/veiculos/dc66ab01-68a8-4dcc-a962-a966d7b6b256.webp"
+  ],
+  "descricao": "A Honda Sahara 300 é uma motocicleta trail de uso misto (cidade, estrada e terra) que substituiu a XRE 300 no Brasil, combinando visual inspirado em motos de rali com motor flex de 293,5 cc e câmbio de 6 marchas.",
+  "opcionais": [
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
