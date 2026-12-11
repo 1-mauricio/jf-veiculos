@@ -1,0 +1,32 @@
+{
+  "nome": "Crosser 150 XTZ",
+  "marca": "Yamaha",
+  "modelo": "XTZ 150 Crosser",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2014,
+  "anoModelo": 2015,
+  "preco": 10990,
+  "km": 85000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Branca",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/2d2c42c2-5a66-4de0-87a2-a05020449d16.webp",
+    "/images/veiculos/fd6831cd-db8b-4972-88ed-772071577e34.webp",
+    "/images/veiculos/5bdf0440-9dda-416e-b4b7-57553abfb85e.webp"
+  ],
+  "descricao": "A Yamaha XTZ 150 Crosser é uma moto trail (on-off road) leve, econômica e voltada para o uso urbano e estradas de terra. Faz parte da primeira geração do modelo e veio nas versões E (freio a tambor na traseira) e ED (freio a disco na traseira).",
+  "opcionais": [
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
