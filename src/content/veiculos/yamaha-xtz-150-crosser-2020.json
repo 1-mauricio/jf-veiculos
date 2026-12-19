@@ -1,0 +1,36 @@
+{
+  "nome": "XTZ 150 CROSSER",
+  "marca": "Yamaha",
+  "modelo": "XTZ 150 CROSSER",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2020,
+  "anoModelo": 2020,
+  "preco": 13999,
+  "km": 145000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/56d1de02-4442-4174-9ecd-d1dd31b45d14.webp",
+    "/images/veiculos/4061cf4f-566f-4748-a10f-feae89ab9e5b.webp",
+    "/images/veiculos/a2d755f2-f004-41dd-8c6b-0be4a712fec7.webp",
+    "/images/veiculos/fae513ab-59fa-4cf0-9666-24f3355f69d6.webp",
+    "/images/veiculos/a5942358-40f0-4d9b-9907-e7a10e721bec.webp"
+  ],
+  "descricao": "A Yamaha XTZ 150 Crosser 2020 é uma trail leve pensada para o dia a dia urbano e trechos de terra, combinando economia, conforto e freio ABS na roda dianteira.",
+  "opcionais": [
+    "Manual e Chave Reserva.",
+    "Moto 100% revisada.",
+    "IPVA 2026 pago."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
