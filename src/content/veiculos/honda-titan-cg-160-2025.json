@@ -1,0 +1,33 @@
+{
+  "nome": "TITAN CG 160",
+  "marca": "Honda",
+  "modelo": "TITAN CG 160",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2025,
+  "anoModelo": 2025,
+  "preco": 20990,
+  "km": 25000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/bc004eeb-00df-4f24-8f0a-8afe4a4bb517.webp",
+    "/images/veiculos/000c2868-57f5-43b5-ab2a-927f700727a4.webp",
+    "/images/veiculos/40c2cf1d-9f0e-4050-a199-4f08af6cd531.webp"
+  ],
+  "descricao": "A Honda CG 160 Titan 2025 é a versão topo de linha da família CG na 10ª geração, marcada por um pacote de atualização que trouxe freio ABS na dianteira, discos nas duas rodas, farol em LED e visual redesenhado.",
+  "opcionais": [
+    "Único dono.",
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
