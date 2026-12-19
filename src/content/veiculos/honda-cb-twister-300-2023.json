@@ -1,0 +1,33 @@
+{
+  "nome": "CB TWISTER 300",
+  "marca": "Honda",
+  "modelo": "CB TWISTER 300",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2023,
+  "anoModelo": 2023,
+  "preco": 23500,
+  "km": 10000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/e31c9d03-741d-43f6-8bab-dd3450740926.webp",
+    "/images/veiculos/ae2f046a-35fb-4ec0-ba22-1efa62ef2631.webp",
+    "/images/veiculos/25b04ca7-0ebb-417c-a798-99fb54c2dc21.webp",
+    "/images/veiculos/cd808e02-8d17-4f8b-bacf-78a09c05bebf.webp"
+  ],
+  "descricao": "A Honda CB 300F Twister 2023 é a naked urbana que substituiu a CB 250F Twister no Brasil, trazendo visual mais agressivo, iluminação full LED, motor flex de 293,5 cm³, câmbio de seis marchas com embreagem deslizante e opções de freio CBS ou ABS.",
+  "opcionais": [
+    "Manual e Chave Reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
