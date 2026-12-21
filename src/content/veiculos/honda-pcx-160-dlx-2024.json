@@ -1,0 +1,33 @@
+{
+  "nome": "PCX 160 DLX",
+  "marca": "Honda",
+  "modelo": "PCX 160 DLX",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2024,
+  "anoModelo": 2024,
+  "preco": 18500,
+  "km": 10000,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "cor": "Branca",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/b13c0c62-87c3-4b58-8f4a-297b951b995e.webp",
+    "/images/veiculos/656e7207-99f0-4b0e-8afd-0d3078470c72.webp",
+    "/images/veiculos/0b1a00cd-a070-4b49-bed9-31a8bbab2305.webp",
+    "/images/veiculos/66451093-e191-443c-aad8-a4062a48bda0.webp"
+  ],
+  "descricao": "A Honda PCX 160 DLX 2024 é uma scooter urbana de porte médio, posicionada como a opção mais completa da linha no ano, com foco em economia, conforto e pacotes eletrônicos de segurança.\nFreios: Discos de 220 mm na dianteira e na traseira, com ABS na roda dianteira.",
+  "opcionais": [
+    "Única dona."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
