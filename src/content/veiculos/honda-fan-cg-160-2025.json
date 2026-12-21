@@ -1,0 +1,33 @@
+{
+  "nome": "Fan CG 160",
+  "marca": "Honda",
+  "modelo": "FAN CG 160",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2025,
+  "anoModelo": 2025,
+  "preco": 18999,
+  "km": 10000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/df5bb09d-6748-475d-8ac7-744768e35fad.webp",
+    "/images/veiculos/f5249166-3670-4e26-80cc-a4c4854b61c7.webp",
+    "/images/veiculos/ad520b3f-a4fa-4e21-9c80-4a604162283b.webp",
+    "/images/veiculos/65197bcc-5fd5-40e1-a334-1f0b4d19f1e5.webp"
+  ],
+  "descricao": "A Honda CG 160 Fan 2025 (10ª geração) é uma street urbana flex voltada para o uso diário e trabalho, que recebeu atualizações de visual, ciclística e adequação às normas do Promot 5.",
+  "opcionais": [
+    "Manual e Chave Reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
