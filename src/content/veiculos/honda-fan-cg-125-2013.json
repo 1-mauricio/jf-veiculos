@@ -1,0 +1,32 @@
+{
+  "nome": "FAN CG 125",
+  "marca": "Honda",
+  "modelo": "FAN CG 125",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2013,
+  "anoModelo": 2013,
+  "preco": 7999,
+  "km": 55000,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/ba6f2b8f-de8f-46ea-905a-dd520b968db5.webp",
+    "/images/veiculos/46b7d1aa-099a-4084-b3c4-0bcc4f8dd6c1.webp",
+    "/images/veiculos/2f8f7848-4285-41ec-8462-aab463b5d19c.webp"
+  ],
+  "descricao": "A Honda CG 125 Fan 2013 é uma moto urbana de entrada, leve e simples, focada em baixo consumo, manutenção barata e uso diário em cidade.",
+  "opcionais": [
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
