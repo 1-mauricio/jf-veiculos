@@ -1,0 +1,32 @@
+{
+  "nome": "TITAN 160",
+  "marca": "Honda",
+  "modelo": "TITAN 160",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2024,
+  "anoModelo": 2024,
+  "preco": 18999,
+  "km": 28000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Preta",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/e0714874-5588-4d97-b544-7bf77f0f67f3.webp",
+    "/images/veiculos/93c29d57-1043-4b2c-9b60-63d26bc13e41.webp",
+    "/images/veiculos/c92e7b42-ddfc-46c7-8628-2f1d6ff5da15.webp"
+  ],
+  "descricao": "A Honda CG 160 Titan 2024 é a versão mais completa da linha CG no Brasil, pensada para uso urbano diário, deslocamentos curtos e trabalho com foco em economia e manutenção simples.",
+  "opcionais": [
+    "Manual e cópia de chave."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
