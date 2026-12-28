@@ -1,0 +1,34 @@
+{
+  "nome": "TITAN 160",
+  "marca": "Honda",
+  "modelo": "TITAN 160",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2021,
+  "anoModelo": 2021,
+  "preco": 15999,
+  "km": 46000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Azul",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/6bfaecc6-310e-4b64-9fb8-e9f6175fee37.webp",
+    "/images/veiculos/fa02da5a-56d8-4988-b1c6-4e706e5e09dc.webp",
+    "/images/veiculos/54c41609-b550-4043-ac81-f71b89651859.webp",
+    "/images/veiculos/a07026d9-a2b6-40e4-8a50-5bc4844f6720.webp"
+  ],
+  "descricao": "A Honda CG 160 Titan 2021 é uma moto street flex voltada ao uso urbano diário e deslocamentos curtos/médios, mantendo a base mecânica e visual do ciclo anterior.",
+  "opcionais": [
+    "Único dono",
+    "Chave reserva e manual."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
