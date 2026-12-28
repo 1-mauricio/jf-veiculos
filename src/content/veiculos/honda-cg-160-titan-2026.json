@@ -1,0 +1,33 @@
+{
+  "nome": "CG 160 TITAN",
+  "marca": "Honda",
+  "modelo": "CG 160 TITAN",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2026,
+  "anoModelo": 2026,
+  "preco": 20990,
+  "km": 2500,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Cinza Perolizado.",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/e89c7dcf-1e93-447a-9080-3314cedbf644.webp",
+    "/images/veiculos/42540b52-fefb-46ec-af9d-f120659bbf04.webp",
+    "/images/veiculos/7f614bfa-836b-4c20-a66f-2703ce7f1977.webp"
+  ],
+  "descricao": "A Honda CG 160 Titan 2026 é a versão mais completa da linha street da Honda no Brasil, combinando motor FlexOne de 162,7 cc, freios a disco com ABS na dianteira, iluminação em LED e painel digital.",
+  "opcionais": [
+    "Único dono.",
+    "Manual e chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
