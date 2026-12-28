@@ -1,0 +1,33 @@
+{
+  "nome": "CG 160 FAN",
+  "marca": "Honda",
+  "modelo": "CG 160 FAN",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2026,
+  "anoModelo": 2026,
+  "preco": 20990,
+  "km": 1500,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/cd46a732-407d-4584-8852-0d05805dcd55.webp",
+    "/images/veiculos/f712ff6d-002f-477e-a714-ebe4726c3c6b.webp",
+    "/images/veiculos/4a014831-6006-4fbb-a7a3-8fa63029d43f.webp",
+    "/images/veiculos/b91efaa6-1acd-4b6a-b4fb-6f979d58b426.webp"
+  ],
+  "descricao": "A Honda CG 160 Fan 2026 é a opção intermediária da linha CG, voltada para uso urbano diário, trabalho e deslocamentos curtos com foco em economia, manutenção simples.",
+  "opcionais": [
+    "Único dono."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
