@@ -1,0 +1,33 @@
+{
+  "nome": "FAZER 250",
+  "marca": "Yamaha",
+  "modelo": "FAZER 250",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2022,
+  "anoModelo": 2022,
+  "preco": 17999,
+  "km": 35000,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/b522c40e-85da-47fa-a923-b1b393a618a1.webp",
+    "/images/veiculos/af4f8df0-c027-4554-a03d-ed8b7f59fc1d.webp",
+    "/images/veiculos/742a6b42-fe72-43a1-8b14-cda713b4949b.webp",
+    "/images/veiculos/a0e35bad-3f25-4c64-92f1-e48f4509b8c0.webp"
+  ],
+  "descricao": "A Yamaha Fazer FZ25 ABS 2022 é uma street flex de 249 cm³ pensada para o uso urbano e viagens curtas, combinando motor confiável, freios ABS de série e dianteira redesenhada com farol projetor em LED.",
+  "opcionais": [
+    "Manual e Chave Reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
