@@ -1,0 +1,33 @@
+{
+  "nome": "TWISTER CB 300",
+  "marca": "Honda",
+  "modelo": "TWISTER CB 300",
+  "tipo": "moto",
+  "categoria": "",
+  "ano": 2025,
+  "anoModelo": 2025,
+  "preco": 24999,
+  "km": 13700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "cor": "Vermelha",
+  "cidade": "Recife",
+  "uf": "PE",
+  "destaque": true,
+  "lancamento": false,
+  "fotos": [
+    "/images/veiculos/76d45f55-e6f6-44f9-9a87-d918a0ba3242.webp",
+    "/images/veiculos/c77493d4-9c4b-4769-ae0a-87d5792742c3.webp",
+    "/images/veiculos/08f23a6e-2340-41b9-92d0-b9a93d6d42e1.webp",
+    "/images/veiculos/c64199f6-b52b-4ca3-b9c2-e68f867beb1f.webp"
+  ],
+  "descricao": "A Honda CB 300F Twister 2025 é uma moto street/naked de média-baixa cilindrada voltada ao uso urbano e a viagens curtas, combinando motor flex de 293,5 cm³, câmbio de 6 marchas e pacote tecnológico com iluminação full LED.",
+  "opcionais": [
+    "Manual e Chave reserva."
+  ],
+  "motor": "",
+  "potencia": "",
+  "portas": null,
+  "cilindrada": "",
+  "criadoEm": ""
+}
